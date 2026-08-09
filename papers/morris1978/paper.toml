@@ -1,0 +1,18 @@
+[paper]
+id = "morris1978"
+title = "Counting Large Numbers of Events in Small Registers"
+authors = ["Robert Morris"]
+year = 1978
+venue = "Communications of the ACM"
+url = "https://doi.org/10.1145/359619.359627"
+
+[claim]
+statement = "The probabilistic Morris counter provides an unbiased estimator of the count: expected value of 2^c - 1 is exactly N."
+expected = 1.0
+comparison = "within"
+tolerance = 0.05
+tolerance_kind = "abs"
+
+[run]
+seed = 42
+timeout_s = 60
