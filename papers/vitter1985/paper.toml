@@ -1,0 +1,18 @@
+[paper]
+id = "vitter1985"
+title = "Random Sampling with a Reservoir"
+authors = ["Jeffrey S. Vitter"]
+year = 1985
+venue = "ACM Transactions on Mathematical Software"
+url = "https://doi.org/10.1145/3147.3165"
+
+[claim]
+statement = "Algorithm R keeps every item of a length-N stream in an n-slot reservoir with probability exactly n/N; for N=100, n=10 the last item's inclusion frequency is 0.1"
+expected = 0.1
+comparison = "within"
+tolerance = 0.005
+tolerance_kind = "abs"
+
+[run]
+seed = 42
+timeout_s = 60
