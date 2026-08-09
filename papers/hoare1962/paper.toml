@@ -1,0 +1,18 @@
+[paper]
+id = "hoare1962"
+title = "Quicksort"
+authors = ["C. A. R. Hoare"]
+year = 1962
+venue = "The Computer Journal"
+url = "https://doi.org/10.1093/comjnl/5.1.10"
+
+[claim]
+statement = "The expected number of comparisons for Quicksort on a randomly permuted array of size n is approximately 2n ln(n)."
+expected = 1.0
+comparison = "within"
+tolerance = 0.05
+tolerance_kind = "abs"
+
+[run]
+seed = 42
+timeout_s = 60
