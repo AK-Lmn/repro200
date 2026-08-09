@@ -1,0 +1,18 @@
+[paper]
+id = "erdos1960"
+title = "On the Evolution of Random Graphs"
+authors = ["Paul Erdős", "Alfréd Rényi"]
+year = 1960
+venue = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences"
+url = "https://www.renyi.hu/~p_erdos/1960-10.pdf"
+
+[claim]
+statement = "In a G(n, p) random graph with mean degree c > 1, a giant component emerges. For c = 2, the giant component fraction is approx 0.7968."
+expected = 0.7968
+comparison = "within"
+tolerance = 0.05
+tolerance_kind = "abs"
+
+[run]
+seed = 42
+timeout_s = 60
