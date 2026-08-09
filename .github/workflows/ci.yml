@@ -1,0 +1,31 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 3 * * 1"   # weekly: papers must STILL reproduce
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Harness unit tests
+        run: |
+          python -m pip install --quiet pytest
+          python -m pytest -q
+      - name: Reproduce every paper
+        run: python -m harness check
+      - name: README table is fresh
+        if: matrix.python-version == '3.13'
+        run: python -m harness readme --check

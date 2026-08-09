@@ -1,0 +1,16 @@
+[paper]
+id = "karger1993"
+title = "Global Min-cuts in RNC, and Other Ramifications of a Simple Min-Cut Algorithm"
+authors = ["David R. Karger"]
+year = 1993
+venue = "SODA"
+url = "https://dl.acm.org/doi/10.5555/313559.313605"
+
+[claim]
+statement = "One run of random edge contraction finds a global min cut with probability ≥ 2/(n(n−1)); for n=20 that bound is 0.00526"
+expected = 0.0052631
+comparison = "ge"
+
+[run]
+seed = 42
+timeout_s = 60

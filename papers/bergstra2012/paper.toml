@@ -1,0 +1,18 @@
+[paper]
+id = "bergstra2012"
+title = "Random Search for Hyper-Parameter Optimization"
+authors = ["James Bergstra", "Yoshua Bengio"]
+year = 2012
+venue = "JMLR"
+url = "https://jmlr.org/papers/v13/bergstra12a.html"
+
+[claim]
+statement = "With a low effective dimensionality objective and a budget of 16 trials, random search beats a 4×4 grid with probability 1 − 0.85¹⁶ ≈ 0.926"
+expected = 0.92568
+comparison = "within"
+tolerance = 0.02
+tolerance_kind = "abs"
+
+[run]
+seed = 42
+timeout_s = 60

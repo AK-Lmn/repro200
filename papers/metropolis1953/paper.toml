@@ -1,0 +1,18 @@
+[paper]
+id = "metropolis1953"
+title = "Equation of State Calculations by Fast Computing Machines"
+authors = ["Nicholas Metropolis", "Arianna W. Rosenbluth", "Marshall N. Rosenbluth", "Augusta H. Teller", "Edward Teller"]
+year = 1953
+venue = "Journal of Chemical Physics"
+url = "https://doi.org/10.1063/1.1699114"
+
+[claim]
+statement = "The Metropolis accept/reject rule samples the target distribution: expectation E[x²] under N(0,1) is recovered as 1.0 by the chain average"
+expected = 1.0
+comparison = "within"
+tolerance = 0.05
+tolerance_kind = "abs"
+
+[run]
+seed = 42
+timeout_s = 60

@@ -1,0 +1,18 @@
+[paper]
+id = "flajolet2007"
+title = "HyperLogLog: the analysis of a near-optimal cardinality estimation algorithm"
+authors = ["Philippe Flajolet", "Éric Fusy", "Olivier Gandouet", "Frédéric Meunier"]
+year = 2007
+venue = "AofA / DMTCS"
+url = "https://doi.org/10.46298/dmtcs.3545"
+
+[claim]
+statement = "Relative standard error of HyperLogLog with m=1024 registers is ≈ 1.04/√m ≈ 3.25%"
+expected = 0.0325
+comparison = "within"
+tolerance = 0.25
+tolerance_kind = "rel"
+
+[run]
+seed = 42
+timeout_s = 90

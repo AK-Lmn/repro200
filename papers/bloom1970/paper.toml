@@ -1,0 +1,18 @@
+[paper]
+id = "bloom1970"
+title = "Space/Time Trade-offs in Hash Coding with Allowable Errors"
+authors = ["Burton H. Bloom"]
+year = 1970
+venue = "Communications of the ACM"
+url = "https://doi.org/10.1145/362686.362692"
+
+[claim]
+statement = "Empirical false-positive rate of a Bloom filter (n=10k, m=100k bits, k=7) matches the predicted (1 − e^(−kn/m))^k ≈ 0.819%"
+expected = 0.008194
+comparison = "within"
+tolerance = 0.002
+tolerance_kind = "abs"
+
+[run]
+seed = 42
+timeout_s = 60
