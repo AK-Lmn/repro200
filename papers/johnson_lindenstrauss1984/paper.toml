@@ -1,0 +1,16 @@
+[paper]
+id = "johnson_lindenstrauss1984"
+title = "Extensions of Lipschitz mappings into a Hilbert space"
+authors = ["William B. Johnson", "Joram Lindenstrauss"]
+year = 1984
+venue = "Contemporary Mathematics"
+url = "https://doi.org/10.1090/conm/026/737400"
+
+[claim]
+statement = "A random projection to k = ⌈4·ln n/(ε²/2 − ε³/3)⌉ dimensions preserves pairwise squared distances within 1±ε; for n=40, ε=0.5 the per-pair tail bound guarantees ≥ 99.88% of pairs preserved"
+expected = 0.9988
+comparison = "ge"
+
+[run]
+seed = 42
+timeout_s = 90
