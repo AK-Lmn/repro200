@@ -1,0 +1,16 @@
+[paper]
+id = "cormode_muthukrishnan2005"
+title = "An Improved Data Stream Summary: The Count-Min Sketch and its Applications"
+authors = ["Graham Cormode", "S. Muthukrishnan"]
+year = 2005
+venue = "Journal of Algorithms"
+url = "https://doi.org/10.1016/j.jalgor.2003.12.001"
+
+[claim]
+statement = "For an insertion-only stream, a Count-Min point estimate never undercounts and exceeds the true frequency by at most epsilon times the stream length with probability at least 1-delta"
+expected = 0.02
+comparison = "le"
+
+[run]
+seed = 42
+timeout_s = 30
